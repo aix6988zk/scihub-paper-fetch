@@ -22,9 +22,10 @@ hr{border:none;border-top:1px solid var(--line);margin:18px 0}
 footer{color:var(--muted);font-size:12px;text-align:center;margin-top:24px}
 </style></head><body><div class="wrap">
 <header class="hero"><h1>Sci-Hub / OA 按 DOI 批量取论文 · SOP 与踩坑</h1>
-<p>WorkBuddy skill: scihub-paper-fetch · 2026-12-24</p>
+<p>WorkBuddy skill: scihub-paper-fetch · 2026-12-24 · <a style="color:#fff" href="https://github.com/aix6988zk/scihub-paper-fetch">GitHub</a></p>
 <div class="badges"><span class="badge">sci-hub.su / .ru / .red / .box</span><span class="badge">sci-hub.al → pdf.bban.top</span><span class="badge">sci-net.xyz iframe</span><span class="badge">Unpaywall / OpenAlex / IEEE hybrid OA</span><span class="badge">scripts/fetch.py</span></div></header>
 <section class="part"><div class="partlab">主流程 · SKILL.md</div><h1 id="sci-hub-oa-doi">Sci-Hub / OA 按 DOI 批量取论文</h1>
+<p>仓库：https://github.com/aix6988zk/scihub-paper-fetch</p>
 <p>把一串 DOI 变成落地 PDF：先跑不需要浏览器的直链通道，再用浏览器查 sci-hub 镜像并收下载，最后校验、命名、出汇总。只用于你有权获取的文献，遵守所在机构规定与当地法律。</p>
 <h2 id="2026-12">结论先行：2026-12 各源真实关系</h2>
 <table>
@@ -139,6 +140,7 @@ python scripts/fetch.py verify ./papers
 <li><code>scripts/fetch.py</code> — 下载/探测/校验（<code>oa</code>, <code>scinet</code>, <code>al</code>, <code>ieee</code>, <code>probe</code>, <code>verify</code>）</li>
 <li><code>references/mirrors-and-endpoints.md</code> — 各端点、响应语义、实测覆盖策略</li>
 <li><code>references/pitfalls.md</code> — 症状→原因→处理手册（含浏览器自动化与表格坑）</li>
+<li>仓库 / 更新：https://github.com/aix6988zk/scihub-paper-fetch （MIT License）</li>
 </ul></section><section class="part"><div class="partlab">各源端点与判读</div><h1 id="2026-12">各通道端点与判读（2026-12 实测）</h1>
 <p>所有 curl / Python 请求在本机需绕过坏代理；脚本已用 <code>ProxyHandler({})</code>，手写 curl 时加 <code>--noproxy "*" --ssl-no-revoke</code>。</p>
 <h2 id="1-sci-hub-sci-hubsu-ru-red-box">1. Sci-Hub 官方镜像：sci-hub.su / .ru / .red / .box</h2>
@@ -372,5 +374,5 @@ python scripts/fetch.py verify ./papers
 <li>禁止用未校验的临时文件当成交付；交付前必须 <code>verify</code>。</li>
 <li>禁止把过程中的多余文件留在用户 Downloads 不清理。</li>
 </ul></section>
-<footer>scihub-paper-fetch · 仅供有权获取文献的研究使用</footer>
+<footer>scihub-paper-fetch · MIT License · 仅供有权获取文献的研究使用 · https://github.com/aix6988zk/scihub-paper-fetch</footer>
 </div></body></html>

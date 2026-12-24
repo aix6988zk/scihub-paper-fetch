@@ -2,9 +2,12 @@
 name: scihub-paper-fetch
 description: 按 DOI 批量获取/归档论文 PDF 的完整流程与脚本。适用于：用户给一批 DOI、Excel/CSV 论文表或竞品论文清单要求「批量下载/找全文/查 sci-hub」；需要试 sci-hub 各镜像（sci-hub.su / .ru / .red / .box / .al）、sci-net.xyz、Unpaywall/OpenAlex OA、IEEE 混合 OA（CC-BY）、arXiv 等来源；或需要产出一份「未获取论文 + DOI/Xplore/Google Scholar 检索入口」清单时。内含单文件工具 scripts/fetch.py 与踩坑手册。
 agent_created: true
+license: MIT. See LICENSE
 ---
 
 # Sci-Hub / OA 按 DOI 批量取论文
+
+仓库：https://github.com/aix6988zk/scihub-paper-fetch
 
 把一串 DOI 变成落地 PDF：先跑不需要浏览器的直链通道，再用浏览器查 sci-hub 镜像并收下载，最后校验、命名、出汇总。只用于你有权获取的文献，遵守所在机构规定与当地法律。
 
@@ -99,3 +102,4 @@ python scripts/fetch.py verify ./papers
 - `scripts/fetch.py` — 下载/探测/校验（`oa`, `scinet`, `al`, `ieee`, `probe`, `verify`）
 - `references/mirrors-and-endpoints.md` — 各端点、响应语义、实测覆盖策略
 - `references/pitfalls.md` — 症状→原因→处理手册（含浏览器自动化与表格坑）
+- 仓库 / 更新：https://github.com/aix6988zk/scihub-paper-fetch （MIT License）

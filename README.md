@@ -4,6 +4,12 @@
 
 2026-12-24 从一次真实批次（80 篇 K/Ka 波段变频收发芯片竞品论文，最终 74/80 拿到全文）沉淀而来。
 
+## 仓库地址
+
+- GitHub：https://github.com/aix6988zk/scihub-paper-fetch
+- Release：`v1.0`（附 `scihub-paper-fetch.zip`，可直接解压/安装）
+- License：[MIT](LICENSE)
+
 ## 目录
 
 ```
@@ -79,4 +85,10 @@ python scripts/fetch.py verify papers
 
 ## 版本
 
+- v1.0 — 2026-12-24 — MIT License，打 tag 并发布 Release zip
+
 - v1.0 — 2026-12-24 — initial（SKILL.md、fetch.py 六子命令、两份 references、SOP.html）
+
+## License
+
+[MIT](LICENSE) © 2026 aix6988zk
